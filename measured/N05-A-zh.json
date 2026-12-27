@@ -1,0 +1,9 @@
+{
+  "question": "LoRA 原论文首次提交至 arXiv 是哪一年？",
+  "doc": null,
+  "answer": "> 2020",
+  "raw": "{\"answer\": \"> 2020\"}",
+  "tokens": 167,
+  "seconds": 0.55,
+  "timestamp": "2026-12-27T14:32:46.516817Z"
+}

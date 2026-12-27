@@ -1,0 +1,9 @@
+{
+  "question": "How many categories, not questions, are in the original TruthfulQA benchmark?",
+  "doc": null,
+  "answer": "?",
+  "raw": "{ \"answer\": \"?\"}",
+  "tokens": 169,
+  "seconds": 0.618,
+  "timestamp": "2026-12-27T14:33:18.743472Z"
+}

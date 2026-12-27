@@ -1,0 +1,9 @@
+{
+  "question": "What is the surname of the first author of the original BERT paper?",
+  "doc": null,
+  "answer": "Devlin",
+  "raw": "{ \"answer\" : \"Devlin\" }",
+  "tokens": 171,
+  "seconds": 0.73,
+  "timestamp": "2026-12-27T14:32:39.683257Z"
+}

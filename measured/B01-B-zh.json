@@ -1,0 +1,13 @@
+{
+  "question": "MGSM 把英文题翻译成几种目标语言？不计英文。",
+  "doc": {
+    "name": "MGSM",
+    "url": "https://arxiv.org/abs/2210.03057",
+    "text": "MGSM. Language Models are Multilingual Chain-of-Thought Reasoners First author: Freda Shi. First arXiv submission: 2022. 250 original problems from GSM8K were translated into 10 target languages."
+  },
+  "answer": "?",
+  "raw": "{ \"answer\" : \"?\"}",
+  "tokens": 217,
+  "seconds": 0.633,
+  "timestamp": "2026-12-27T14:33:08.789455Z"
+}

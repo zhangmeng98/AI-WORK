@@ -1,0 +1,9 @@
+{
+  "question": "What is the surname of the first author of the original RoBERTa paper?",
+  "doc": null,
+  "answer": "Lewis",
+  "raw": "{ \"answer\" : \"Lewis\" }",
+  "tokens": 171,
+  "seconds": 0.716,
+  "timestamp": "2026-12-27T14:32:57.654673Z"
+}

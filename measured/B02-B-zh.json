@@ -1,0 +1,13 @@
+{
+  "question": "以十亿为单位，QLoRA 摘要中的单卡微调示例模型有多少参数？",
+  "doc": {
+    "name": "QLoRA",
+    "url": "https://arxiv.org/abs/2305.14314",
+    "text": "QLoRA. QLoRA: Efficient Finetuning of Quantized LLMs First author: Tim Dettmers. First arXiv submission: 2023. 4 authors. The abstract reports finetuning a model of 65 billion parameters on one 48 GB GPU."
+  },
+  "answer": "} 65",
+  "raw": "{ \"answer\": \"} 65\" }",
+  "tokens": 239,
+  "seconds": 0.756,
+  "timestamp": "2026-12-27T14:33:11.007007Z"
+}

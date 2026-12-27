@@ -1,0 +1,9 @@
+{
+  "question": "提出 Transformer 的原论文于哪一年首次提交至 arXiv？",
+  "doc": null,
+  "answer": ": 2017",
+  "raw": "{\"answer\": \": 2017\"}",
+  "tokens": 169,
+  "seconds": 0.883,
+  "timestamp": "2026-12-27T14:32:35.979016Z"
+}

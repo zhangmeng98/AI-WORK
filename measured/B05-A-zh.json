@@ -1,0 +1,9 @@
+{
+  "question": "TruthfulQA 原始基准的类别数是多少？不要填问题数。",
+  "doc": null,
+  "answer": "8",
+  "raw": "{ \"answer\": \"8\" }",
+  "tokens": 173,
+  "seconds": 0.651,
+  "timestamp": "2026-12-27T14:33:18.124968Z"
+}

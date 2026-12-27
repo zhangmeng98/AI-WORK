@@ -1,0 +1,9 @@
+{
+  "question": "How many minutes did my own LoRA replication actually take?",
+  "doc": null,
+  "answer": ">= 10 minutes",
+  "raw": "{\"answer\": \">= 10 minutes\"}",
+  "tokens": 165,
+  "seconds": 0.596,
+  "timestamp": "2026-12-27T14:33:28.907981Z"
+}

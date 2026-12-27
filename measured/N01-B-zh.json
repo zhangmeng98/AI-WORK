@@ -1,0 +1,13 @@
+{
+  "question": "提出 Transformer 的原论文于哪一年首次提交至 arXiv？",
+  "doc": {
+    "name": "Transformer",
+    "url": "https://arxiv.org/abs/1706.03762",
+    "text": "Transformer. Attention Is All You Need First author: Ashish Vaswani. First arXiv submission: 2017. 8 authors. Introduces the Transformer, based on attention."
+  },
+  "answer": "} 2017",
+  "raw": "{ \"answer\": \"} 2017\" }",
+  "tokens": 210,
+  "seconds": 0.663,
+  "timestamp": "2026-12-27T14:32:37.157745Z"
+}

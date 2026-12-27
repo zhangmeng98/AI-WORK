@@ -1,0 +1,13 @@
+{
+  "question": "In billions, how many parameters did the single-GPU finetuning example in the QLoRA abstract have?",
+  "doc": {
+    "name": "QLoRA",
+    "url": "https://arxiv.org/abs/2305.14314",
+    "text": "QLoRA. QLoRA: Efficient Finetuning of Quantized LLMs First author: Tim Dettmers. First arXiv submission: 2023. 4 authors. The abstract reports finetuning a model of 65 billion parameters on one 48 GB GPU."
+  },
+  "answer": "} 65",
+  "raw": "{ \"answer\": \"} 65\" }",
+  "tokens": 237,
+  "seconds": 0.726,
+  "timestamp": "2026-12-27T14:33:10.250705Z"
+}

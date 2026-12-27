@@ -1,0 +1,9 @@
+{
+  "question": "Which dataset supplied the original problems for MGSM? Give the acronym only.",
+  "doc": null,
+  "answer": "CIFAR",
+  "raw": "{ \"answer\" : \"CIFAR\" }",
+  "tokens": 172,
+  "seconds": 0.772,
+  "timestamp": "2026-12-27T14:33:06.147071Z"
+}

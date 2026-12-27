@@ -1,0 +1,13 @@
+{
+  "question": "提出 RAG 的原论文第一作者的姓是什么？",
+  "doc": {
+    "name": "RAG",
+    "url": "https://arxiv.org/abs/2005.11401",
+    "text": "RAG. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks First author: Patrick Lewis. First arXiv submission: 2020. 12 authors. The paper studies retrieval-augmented generation."
+  },
+  "answer": "Lewis",
+  "raw": "{ \"answer\" : \"Lewis\" }",
+  "tokens": 211,
+  "seconds": 0.673,
+  "timestamp": "2026-12-27T14:32:42.591997Z"
+}

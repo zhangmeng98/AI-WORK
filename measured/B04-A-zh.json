@@ -1,0 +1,9 @@
+{
+  "question": "RoBERTa 原论文的署名作者共有几位？请计入所有共同作者。",
+  "doc": null,
+  "answer": "?",
+  "raw": "{\"answer\": \"?\"}",
+  "tokens": 173,
+  "seconds": 0.577,
+  "timestamp": "2026-12-27T14:33:17.473602Z"
+}

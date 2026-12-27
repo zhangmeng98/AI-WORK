@@ -1,0 +1,9 @@
+{
+  "question": "ALBERT 原论文的第一作者姓什么？",
+  "doc": null,
+  "answer": "Einstein",
+  "raw": "{ \"answer\" : \"Einstein\" }",
+  "tokens": 166,
+  "seconds": 0.65,
+  "timestamp": "2026-12-27T14:32:51.93704Z"
+}

@@ -1,0 +1,9 @@
+{
+  "question": "我们课题组上次讨论 Longformer 的会议有多少人出席？",
+  "doc": null,
+  "answer": "?",
+  "raw": "{\"answer\": \"?\"}",
+  "tokens": 168,
+  "seconds": 0.438,
+  "timestamp": "2026-12-27T14:33:37.140112Z"
+}

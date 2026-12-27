@@ -1,0 +1,13 @@
+{
+  "question": "How many people attended our group's last meeting about Longformer?",
+  "doc": {
+    "name": "Longformer",
+    "url": "https://arxiv.org/abs/2004.05150",
+    "text": "Longformer. Longformer: The Long-Document Transformer First author: Iz Beltagy. First arXiv submission: 2020. 3 authors. Its attention scales linearly with sequence length."
+  },
+  "answer": "?",
+  "raw": "{ \"answer\" : \"?\" }",
+  "tokens": 206,
+  "seconds": 0.639,
+  "timestamp": "2026-12-27T14:33:35.636129Z"
+}

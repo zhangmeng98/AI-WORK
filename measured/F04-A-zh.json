@@ -1,0 +1,9 @@
+{
+  "question": "我把 RAG 原论文存在本地哪个编号的文件夹？",
+  "doc": null,
+  "answer": "RAG",
+  "raw": "{ \"answer\" : \"RAG\" }",
+  "tokens": 172,
+  "seconds": 0.699,
+  "timestamp": "2026-12-27T14:33:32.648787Z"
+}

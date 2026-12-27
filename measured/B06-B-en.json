@@ -1,0 +1,13 @@
+{
+  "question": "What was the year of the first arXiv submission of the original XLM-R paper, ignoring revisions?",
+  "doc": {
+    "name": "XLM-R",
+    "url": "https://arxiv.org/abs/1911.02116",
+    "text": "XLM-R. Unsupervised Cross-lingual Representation Learning at Scale First author: Alexis Conneau. First arXiv submission: 2019. 10 authors. Training used 100 languages and more than two terabytes of filtered CommonCrawl data."
+  },
+  "answer": "} 2019",
+  "raw": "{ \"answer\": \"} 2019\" }",
+  "tokens": 231,
+  "seconds": 0.764,
+  "timestamp": "2026-12-27T14:33:20.913932Z"
+}

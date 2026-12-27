@@ -1,0 +1,13 @@
+{
+  "question": "How many original math problems were translated for MGSM?",
+  "doc": {
+    "name": "MGSM",
+    "url": "https://arxiv.org/abs/2210.03057",
+    "text": "MGSM. Language Models are Multilingual Chain-of-Thought Reasoners First author: Freda Shi. First arXiv submission: 2022. 250 original problems from GSM8K were translated into 10 target languages."
+  },
+  "answer": ">250",
+  "raw": "{ \"answer\" : \">250\" }",
+  "tokens": 212,
+  "seconds": 0.731,
+  "timestamp": "2026-12-27T14:32:44.017963Z"
+}

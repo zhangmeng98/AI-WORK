@@ -1,0 +1,13 @@
+{
+  "question": "RoBERTa 原论文的第一作者姓什么？",
+  "doc": {
+    "name": "RoBERTa",
+    "url": "https://arxiv.org/abs/1907.11692",
+    "text": "RoBERTa. RoBERTa: A Robustly Optimized BERT Pretraining Approach First author: Yinhan Liu. First arXiv submission: 2019. 10 authors. This work examines BERT pretraining choices."
+  },
+  "answer": "Liu",
+  "raw": "{ \"answer\": \"Liu\" }",
+  "tokens": 211,
+  "seconds": 0.594,
+  "timestamp": "2026-12-27T14:32:58.249212Z"
+}

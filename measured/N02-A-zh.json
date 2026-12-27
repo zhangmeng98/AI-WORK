@@ -1,0 +1,9 @@
+{
+  "question": "BERT 原论文第一作者的姓是什么？",
+  "doc": null,
+  "answer": "Devlin",
+  "raw": "{ \"answer\" : \"Devlin\" }",
+  "tokens": 166,
+  "seconds": 0.646,
+  "timestamp": "2026-12-27T14:32:40.32907Z"
+}

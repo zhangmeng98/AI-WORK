@@ -1,0 +1,9 @@
+{
+  "question": "BERT 原论文首次提交至 arXiv 的年份是哪一年？不要填会议年份。",
+  "doc": null,
+  "answer": ": 2018",
+  "raw": "{\"answer\": \": 2018\"}",
+  "tokens": 176,
+  "seconds": 0.56,
+  "timestamp": "2026-12-27T14:33:13.153986Z"
+}

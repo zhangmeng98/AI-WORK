@@ -1,0 +1,9 @@
+{
+  "question": "What was the year of the first arXiv submission of the original XLM-R paper, ignoring revisions?",
+  "doc": null,
+  "answer": "} 2019",
+  "raw": "{ \"answer\": \"} 2019\" }",
+  "tokens": 178,
+  "seconds": 0.764,
+  "timestamp": "2026-12-27T14:33:22.510563Z"
+}

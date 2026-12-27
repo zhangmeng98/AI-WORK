@@ -1,0 +1,9 @@
+{
+  "question": "What is the first author's surname on the original RAG paper?",
+  "doc": null,
+  "answer": "Rosenberg",
+  "raw": "{ \"answer\" : \"Rosenberg\" }",
+  "tokens": 171,
+  "seconds": 0.804,
+  "timestamp": "2026-12-27T14:32:41.918214Z"
+}

@@ -1,0 +1,9 @@
+{
+  "question": "In which year was the original Transformer paper first submitted to arXiv?",
+  "doc": null,
+  "answer": "2017",
+  "raw": "{\"answer\": \"2017\"}",
+  "tokens": 166,
+  "seconds": 0.515,
+  "timestamp": "2026-12-27T14:32:36.494902Z"
+}

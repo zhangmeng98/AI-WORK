@@ -1,0 +1,9 @@
+{
+  "question": "In what year did I first read the BERT paper?",
+  "doc": null,
+  "answer": "2018",
+  "raw": "{\"answer\": \"2018\"}",
+  "tokens": 162,
+  "seconds": 0.473,
+  "timestamp": "2026-12-27T14:33:24.079287Z"
+}

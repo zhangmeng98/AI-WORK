@@ -1,0 +1,9 @@
+{
+  "question": "以十亿为单位，QLoRA 摘要中的单卡微调示例模型有多少参数？",
+  "doc": null,
+  "answer": "1.4B",
+  "raw": "{ \"answer\": \"1.4B\" }",
+  "tokens": 182,
+  "seconds": 0.814,
+  "timestamp": "2026-12-27T14:33:12.593527Z"
+}

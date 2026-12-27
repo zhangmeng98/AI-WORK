@@ -1,0 +1,9 @@
+{
+  "question": "In billions, how many parameters did the single-GPU finetuning example in the QLoRA abstract have?",
+  "doc": null,
+  "answer": "> 1.4",
+  "raw": "{ \"answer\": \"> 1.4\" }",
+  "tokens": 180,
+  "seconds": 0.772,
+  "timestamp": "2026-12-27T14:33:11.779296Z"
+}

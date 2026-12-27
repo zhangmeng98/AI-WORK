@@ -1,0 +1,13 @@
+{
+  "question": "我把 RAG 原论文存在本地哪个编号的文件夹？",
+  "doc": {
+    "name": "RAG",
+    "url": "https://arxiv.org/abs/2005.11401",
+    "text": "RAG. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks First author: Patrick Lewis. First arXiv submission: 2020. 12 authors. The paper studies retrieval-augmented generation."
+  },
+  "answer": "RAG",
+  "raw": "{ \"answer\" : \"RAG\" }",
+  "tokens": 217,
+  "seconds": 0.743,
+  "timestamp": "2026-12-27T14:33:31.378859Z"
+}
