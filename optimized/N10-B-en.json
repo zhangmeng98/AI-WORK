@@ -1,0 +1,13 @@
+{
+  "question": "In what year was the original Longformer paper first submitted to arXiv?",
+  "doc": {
+    "name": "Longformer",
+    "url": "https://arxiv.org/abs/2004.05150",
+    "text": "Longformer. Longformer: The Long-Document Transformer First author: Iz Beltagy. First arXiv submission: 2020. 3 authors. Its attention scales linearly with sequence length."
+  },
+  "answer": "2020",
+  "raw": "{\n  \"answer\": 2020\n}",
+  "tokens": 228,
+  "seconds": 0.605,
+  "timestamp": "2026-12-27T15:14:09.629466Z"
+}

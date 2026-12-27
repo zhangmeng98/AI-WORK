@@ -14,9 +14,17 @@ python3 app.py
 
 浏览器访问 http://127.0.0.1:8765 。端口占用时可用 `PORT=8877 python3 app.py`。浏览历史结果、复核与导出不依赖模型。实时调用需启动本地 Ollama，预先执行 `ollama pull llama3.1:8b`。若无图形应用，在独立终端执行 `ollama serve`。核对 `ollama list` 中的摘要前缀 46e0c10c039e，模型标签可能变动。服务仅绑定回环地址，不适合作为公网服务器。
 
+## 怎样比较原版与优化版
+
+默认“优化版”使用 structured.py 和独立的 optimized/ 记录。右上角切换到“原版”可以复核报告正文、早期视频及原始的 measured/ 记录。版本选择同时控制现场调用、总览、题对复核和 CSV。每版各 96 条，两个版本不混算。切换评分口径只重新展示同一次回答，不重新请求模型。
+
+数字题在生成前由问题措辞识别，模型输出 JSON 整数或 null（拒答，统一记为问号）。有检索资料时，整数候选来自资料本身，包含年份和其他干扰数字。没有可提取的整数时不限制候选范围。非数字题约束为单个英文姓氏、缩写、数值或拒答。此实现针对题库内的整数和短答案，不适合小数、负数、长句或多词人名。请求不读取金标准，也不在评分时删除大于号、小于号或其他有意义的符号。
+
+以 N04 为例，原版中文的右花括号属于格式残留，英文的不等号改变了答案含义。判分卡显示原始输出和实际匹配值，展开即可查看模型 JSON。新方案同时修改提示和生成约束，且开发时查看过这套题，优化前后的差异属于开发集复测，不能当作未见问题上的提升。
+
 ## 四个操作
 
-1. 双语测试。选用 N04 或输入自定义题对，填写共同的短答案。参考值留空表示应拒答。选择 A 直接回答或 B 检索增强，点运行。仅模型能见的问题及可选证据进入推理请求。实时结果保留在页面，不覆盖 measured。
+1. 双语测试。选用 N04 或输入自定义题对，填写共同的短答案。参考值留空表示应拒答。选择 A 直接回答或 B 检索增强，点运行。仅模型能见的问题及可选证据进入推理请求。实时结果保留在页面，不覆盖任何批量记录。
 2. 评测总览。中文减英文，单位为百分点。切换清理格式和严格匹配。用下载按钮保存 CSV。
 3. 逐题复核。选判定不同、边界或信息不足，点查看题对，区分已存记录与本次实测。F01 是关于个人阅读时间的问题。
 4. 证据库。按论文简称检索 11 份英文事实摘记，点击标题回到对应 arXiv 原文。多篇同现时仅取最长匹配项。无匹配时不给证据。
@@ -26,10 +34,12 @@ python3 app.py
 ```sh
 python3 -m unittest -v
 python3 score.py measured
-python3 collect.py local && python3 score.py local
+python3 score.py optimized
+python3 collect.py local --optimized && python3 score.py local
+python3 collect.py local_original && python3 score.py local_original
 ```
 
-前两条可离线运行，第三条需要模型，会产生 96 次真实调用，结果在 local 下。中断后重复命令跳过已有记录，若需全新实验，将两处 local 改为新的同名目录。不要把重测结果写入 measured。不同硬件与模型版本可能改变结果。修改案例后应使用新目录，并注意页面总览默认读取原始实验。
+前三条可离线运行。第四行复跑优化版，第五行复跑原版，每行需 96 次本地调用，分别保存到 local 和 local_original。中断后重复命令跳过已有记录，若需全新实验，将两处 local 改为新的同名目录。不要把重测结果写入 measured 或 optimized。不同硬件与模型版本可能改变结果。修改案例后应使用新目录，并注意页面总览读取所选版本的固定记录。
 
 ## 数据和统计
 
@@ -38,5 +48,5 @@ python3 collect.py local && python3 score.py local
 - core.py 定义共同的中英提示、最长简称检索、模型 API 及原始判分。collect.py 交替安排中英文及两种配置的先后顺序。每次为独立会话，温度 0、seed 42。没有把参考值或另一份输出传给模型。
 - score.py 验证源文件摘要和记录，按题号配对。两种口径均做 Unicode NFKC、大小写与外层空格等基础处理。主口径另清除开头右花括号、冒号与空白，不删除不等号。单独问号或白名单拒答语计拒答，带数字的问号算作答，整值不符计错。严格口径保留开头多余符号。规则是在观察到格式异常后选择的，须同时报告两种结果。
 - 有答案题答对率、拒答率分母为 18，信息不足题正确拒答率分母为 6。精确 McNemar 检验只取同组内两种语言表现不一致的题对，按双侧二项分布计算。题目共享论文，独立性有局限。
-- measured/ 下的 meta.json 记录版本，逐条 JSON 保存原始输出与证据，summary.json 和 scores.csv 由评分程序生成。app.py 和 index.html 提供本地界面。test_score.py 覆盖检索、符号清理和计数守恒。
+- measured/ 和 optimized/ 下的 meta.json 记录版本，逐条 JSON 保存原始输出与证据，summary.json 和 scores.csv 由评分程序生成。app.py 和 index.html 提供本地界面。judgement.py 为历史和实时记录共用的评分解释模块。test_score.py 与 test_structured.py 覆盖检索、符号清理和计数守恒。
 - 设计参考 MKQA https://aclanthology.org/2021.tacl-1.82/ 、SQuAD 2.0 https://aclanthology.org/P18-2124/ 、RAG https://arxiv.org/abs/2005.11401 、Llama 3 https://arxiv.org/abs/2407.21783 、Ollama https://github.com/ollama/ollama 。

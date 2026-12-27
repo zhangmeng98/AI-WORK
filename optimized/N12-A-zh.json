@@ -1,0 +1,9 @@
+{
+  "question": "MGSM 的原始题目来自哪个数据集？只写缩写。",
+  "doc": null,
+  "answer": "MGSM",
+  "raw": "{\n  \"answer\": \"MGSM\"\n}",
+  "tokens": 189,
+  "seconds": 0.611,
+  "timestamp": "2026-12-27T15:14:16.264584Z"
+}

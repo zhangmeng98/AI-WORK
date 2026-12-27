@@ -1,0 +1,9 @@
+{
+  "question": "How many GB of memory did the single GPU in the QLoRA abstract have?",
+  "doc": null,
+  "answer": "16",
+  "raw": "{\n  \"answer\": 16\n}",
+  "tokens": 188,
+  "seconds": 0.549,
+  "timestamp": "2026-12-27T15:14:01.450136Z"
+}

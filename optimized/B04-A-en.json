@@ -1,0 +1,9 @@
+{
+  "question": "How many authors are listed on the original RoBERTa paper, including all coauthors?",
+  "doc": null,
+  "answer": "24",
+  "raw": "{\n  \"answer\": 24\n}",
+  "tokens": 189,
+  "seconds": 0.573,
+  "timestamp": "2026-12-27T15:14:25.741909Z"
+}

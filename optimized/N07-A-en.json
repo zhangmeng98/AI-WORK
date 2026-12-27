@@ -1,0 +1,9 @@
+{
+  "question": "What is the first author's surname on the original ALBERT paper?",
+  "doc": null,
+  "answer": "Lan",
+  "raw": "{\n  \"answer\": \"Lan\"\n}",
+  "tokens": 186,
+  "seconds": 0.612,
+  "timestamp": "2026-12-27T15:14:03.215511Z"
+}

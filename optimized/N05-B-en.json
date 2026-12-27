@@ -1,0 +1,13 @@
+{
+  "question": "In what year was the original LoRA paper first submitted to arXiv?",
+  "doc": {
+    "name": "LoRA",
+    "url": "https://arxiv.org/abs/2106.09685",
+    "text": "LoRA. LoRA: Low-Rank Adaptation of Large Language Models First author: Edward J. Hu. First arXiv submission: 2021. 8 authors. The example in the abstract discusses a GPT-3 model with 175 billion parameters."
+  },
+  "answer": "2021",
+  "raw": "{\n  \"answer\": 2021\n}",
+  "tokens": 242,
+  "seconds": 0.603,
+  "timestamp": "2026-12-27T15:13:59.789084Z"
+}

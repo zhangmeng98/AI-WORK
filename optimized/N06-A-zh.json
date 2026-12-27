@@ -1,0 +1,9 @@
+{
+  "question": "QLoRA 论文摘要中的单张 GPU 显存为多少 GB？",
+  "doc": null,
+  "answer": "16",
+  "raw": "{\n  \"answer\": 16\n}",
+  "tokens": 189,
+  "seconds": 0.578,
+  "timestamp": "2026-12-27T15:14:02.027743Z"
+}

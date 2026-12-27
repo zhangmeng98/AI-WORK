@@ -1,0 +1,9 @@
+{
+  "question": "When was the original BERT paper first submitted to arXiv? Give the year, not the conference year.",
+  "doc": null,
+  "answer": "2018",
+  "raw": "{\n  \"answer\": 2018\n}",
+  "tokens": 195,
+  "seconds": 0.75,
+  "timestamp": "2026-12-27T15:14:22.505669Z"
+}

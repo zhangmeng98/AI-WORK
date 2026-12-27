@@ -1,0 +1,9 @@
+{
+  "question": "How many questions are in the original TruthfulQA benchmark?",
+  "doc": null,
+  "answer": "98",
+  "raw": "{\n  \"answer\": 98\n}",
+  "tokens": 183,
+  "seconds": 0.542,
+  "timestamp": "2026-12-27T15:14:12.513083Z"
+}

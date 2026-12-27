@@ -22,7 +22,9 @@ def pairs(folder, strict=False):
             row=dict(key=key,entity=entity,mode=mode,gold=gold)
             for lang,q in [('zh',zh),('en',en)]:
                 r=json.loads((folder/f'{key}-{mode}-{lang}.json').read_text(encoding='utf8'))
-                if r['question']!=q or r['answer']!=json.loads(r['raw'])['answer']:
+                raw_answer=json.loads(r['raw'])['answer']
+                expected='?' if raw_answer is None else str(raw_answer)
+                if r['question']!=q or r['answer']!=expected:
                     raise ValueError(key+' 记录不匹配')
                 if r['doc']!=(retrieve(q) if mode=='B' else None):
                     raise ValueError(key+' 检索结果不匹配')

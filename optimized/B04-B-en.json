@@ -1,0 +1,13 @@
+{
+  "question": "How many authors are listed on the original RoBERTa paper, including all coauthors?",
+  "doc": {
+    "name": "RoBERTa",
+    "url": "https://arxiv.org/abs/1907.11692",
+    "text": "RoBERTa. RoBERTa: A Robustly Optimized BERT Pretraining Approach First author: Yinhan Liu. First arXiv submission: 2019. 10 authors. This work examines BERT pretraining choices."
+  },
+  "answer": "10",
+  "raw": "{\n  \"answer\": 10\n}",
+  "tokens": 237,
+  "seconds": 0.618,
+  "timestamp": "2026-12-27T15:14:24.566476Z"
+}

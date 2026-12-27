@@ -1,0 +1,9 @@
+{
+  "question": "MGSM 把英文题翻译成几种目标语言？不计英文。",
+  "doc": null,
+  "answer": "13",
+  "raw": "{\n  \"answer\": 13\n}",
+  "tokens": 189,
+  "seconds": 0.564,
+  "timestamp": "2026-12-27T15:14:16.829779Z"
+}

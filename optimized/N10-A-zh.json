@@ -1,0 +1,9 @@
+{
+  "question": "Longformer 原论文首次提交至 arXiv 是哪一年？",
+  "doc": null,
+  "answer": "2020",
+  "raw": "{\n  \"answer\": 2020\n}",
+  "tokens": 187,
+  "seconds": 0.588,
+  "timestamp": "2026-12-27T15:14:11.429912Z"
+}

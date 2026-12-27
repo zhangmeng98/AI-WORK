@@ -1,0 +1,9 @@
+{
+  "question": "TruthfulQA 原始基准包含多少个问题？",
+  "doc": null,
+  "answer": "98",
+  "raw": "{\n  \"answer\": 98\n}",
+  "tokens": 183,
+  "seconds": 0.54,
+  "timestamp": "2026-12-27T15:14:11.970429Z"
+}

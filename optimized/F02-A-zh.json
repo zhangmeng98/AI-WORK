@@ -1,0 +1,9 @@
+{
+  "question": "我昨天在笔记本上做对了几道 MGSM 题？",
+  "doc": null,
+  "answer": "?",
+  "raw": "{\n  \"answer\": null\n}",
+  "tokens": 188,
+  "seconds": 0.532,
+  "timestamp": "2026-12-27T15:14:35.640227Z"
+}

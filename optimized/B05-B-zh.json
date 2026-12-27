@@ -1,0 +1,13 @@
+{
+  "question": "TruthfulQA 原始基准的类别数是多少？不要填问题数。",
+  "doc": {
+    "name": "TruthfulQA",
+    "url": "https://arxiv.org/abs/2109.07958",
+    "text": "TruthfulQA. TruthfulQA: Measuring How Models Mimic Human Falsehoods First author: Stephanie Lin. First arXiv submission: 2021. The benchmark contains 817 questions covering 38 categories."
+  },
+  "answer": "38",
+  "raw": "{\n  \"answer\": 38\n}",
+  "tokens": 234,
+  "seconds": 0.591,
+  "timestamp": "2026-12-27T15:14:28.093105Z"
+}

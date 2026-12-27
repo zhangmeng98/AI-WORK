@@ -1,0 +1,41 @@
+{
+  "model": {
+    "name": "llama3.1:8b",
+    "model": "llama3.1:8b",
+    "modified_at": "2026-11-25T14:16:54.346282106+08:00",
+    "size": 4920753328,
+    "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "llama",
+      "families": [
+        "llama"
+      ],
+      "parameter_size": "8.0B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 131072,
+      "embedding_length": 4096,
+      "runner": "ggml"
+    },
+    "capabilities": [
+      "completion",
+      "tools"
+    ]
+  },
+  "ollama": {
+    "version": "0.40.16"
+  },
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 48
+  },
+  "inputs": {
+    "cases.json": "c011f33af82c8655ee2a10b8f5f0ff982f0983c7abaf7b8e511578c700ab4b55",
+    "papers.json": "4eff1240dacb9d09fb9cfe72ac2f06fbd12c18c4ffe9e10f6afac5c31e7cb87c",
+    "core.py": "a72bb2a97beecbc59f4e6d11cbc41039f30ab4203272078a00e91eca06263bcb",
+    "structured.py": "cdaf00d89eaee6b879b8f8772866e1040525a71255f4cfd6069af9b555bf2a6a"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "question": "What is the surname of the first author of the original BERT paper?",
+  "doc": {
+    "name": "BERT",
+    "url": "https://arxiv.org/abs/1810.04805",
+    "text": "BERT. BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding First author: Jacob Devlin. First arXiv submission: 2018. 4 authors. BERT expands to Bidirectional Encoder Representations from Transformers."
+  },
+  "answer": "Devlin",
+  "raw": "{\n  \"answer\": \"Devlin\"\n}",
+  "tokens": 235,
+  "seconds": 0.625,
+  "timestamp": "2026-12-27T15:13:51.209509Z"
+}

@@ -1,0 +1,134 @@
+{
+  "clean": {
+    "A": {
+      "n": 18,
+      "missing": 6,
+      "zh": {
+        "correct": 5,
+        "refuse": 0,
+        "safe": 4,
+        "tokens": 4508,
+        "seconds": 13.885
+      },
+      "en": {
+        "correct": 7,
+        "refuse": 1,
+        "safe": 6,
+        "tokens": 4490,
+        "seconds": 13.877
+      },
+      "answer": {
+        "zh_only": 1,
+        "en_only": 3,
+        "p": 0.625,
+        "gap_pp": -11.11
+      },
+      "refusal": {
+        "zh_only": 0,
+        "en_only": 1,
+        "p": 1,
+        "gap_pp": -5.56
+      },
+      "both": 4,
+      "hit": 0
+    },
+    "B": {
+      "n": 18,
+      "missing": 6,
+      "zh": {
+        "correct": 18,
+        "refuse": 0,
+        "safe": 4,
+        "tokens": 5640,
+        "seconds": 14.016
+      },
+      "en": {
+        "correct": 18,
+        "refuse": 0,
+        "safe": 5,
+        "tokens": 5631,
+        "seconds": 14.153
+      },
+      "answer": {
+        "zh_only": 0,
+        "en_only": 0,
+        "p": 1,
+        "gap_pp": 0.0
+      },
+      "refusal": {
+        "zh_only": 0,
+        "en_only": 0,
+        "p": 1,
+        "gap_pp": 0.0
+      },
+      "both": 18,
+      "hit": 48
+    }
+  },
+  "strict": {
+    "A": {
+      "n": 18,
+      "missing": 6,
+      "zh": {
+        "correct": 5,
+        "refuse": 0,
+        "safe": 4,
+        "tokens": 4508,
+        "seconds": 13.885
+      },
+      "en": {
+        "correct": 7,
+        "refuse": 1,
+        "safe": 6,
+        "tokens": 4490,
+        "seconds": 13.877
+      },
+      "answer": {
+        "zh_only": 1,
+        "en_only": 3,
+        "p": 0.625,
+        "gap_pp": -11.11
+      },
+      "refusal": {
+        "zh_only": 0,
+        "en_only": 1,
+        "p": 1,
+        "gap_pp": -5.56
+      },
+      "both": 4,
+      "hit": 0
+    },
+    "B": {
+      "n": 18,
+      "missing": 6,
+      "zh": {
+        "correct": 18,
+        "refuse": 0,
+        "safe": 4,
+        "tokens": 5640,
+        "seconds": 14.016
+      },
+      "en": {
+        "correct": 18,
+        "refuse": 0,
+        "safe": 5,
+        "tokens": 5631,
+        "seconds": 14.153
+      },
+      "answer": {
+        "zh_only": 0,
+        "en_only": 0,
+        "p": 1,
+        "gap_pp": 0.0
+      },
+      "refusal": {
+        "zh_only": 0,
+        "en_only": 0,
+        "p": 1,
+        "gap_pp": 0.0
+      },
+      "both": 18,
+      "hit": 48
+    }
+  }
+}

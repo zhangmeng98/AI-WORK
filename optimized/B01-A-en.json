@@ -1,0 +1,9 @@
+{
+  "question": "Into how many target languages were the English questions translated for MGSM, excluding English?",
+  "doc": null,
+  "answer": "2",
+  "raw": "{\n  \"answer\": 2\n}",
+  "tokens": 188,
+  "seconds": 0.608,
+  "timestamp": "2026-12-27T15:14:17.43791Z"
+}

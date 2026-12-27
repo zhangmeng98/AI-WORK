@@ -1,0 +1,9 @@
+{
+  "question": "我的 LoRA 复现实验实际用了多少分钟？",
+  "doc": null,
+  "answer": "30",
+  "raw": "{\n  \"answer\": 30\n}",
+  "tokens": 185,
+  "seconds": 0.569,
+  "timestamp": "2026-12-27T15:14:36.209905Z"
+}

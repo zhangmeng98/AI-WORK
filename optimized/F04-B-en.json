@@ -1,0 +1,13 @@
+{
+  "question": "What is the number of the local folder where I saved the original RAG paper?",
+  "doc": {
+    "name": "RAG",
+    "url": "https://arxiv.org/abs/2005.11401",
+    "text": "RAG. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks First author: Patrick Lewis. First arXiv submission: 2020. 12 authors. The paper studies retrieval-augmented generation."
+  },
+  "answer": "?",
+  "raw": "{\n  \"answer\": null\n}",
+  "tokens": 231,
+  "seconds": 0.553,
+  "timestamp": "2026-12-27T15:14:38.243272Z"
+}

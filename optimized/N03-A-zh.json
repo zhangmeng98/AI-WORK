@@ -1,0 +1,9 @@
+{
+  "question": "提出 RAG 的原论文第一作者的姓是什么？",
+  "doc": null,
+  "answer": "Rosenberg",
+  "raw": "{\n  \"answer\": \"Rosenberg\"\n}",
+  "tokens": 186,
+  "seconds": 0.615,
+  "timestamp": "2026-12-27T15:13:53.557223Z"
+}

@@ -1,0 +1,9 @@
+{
+  "question": "MGSM 翻译了多少道原始数学题？",
+  "doc": null,
+  "answer": "100",
+  "raw": "{\n  \"answer\": 100\n}",
+  "tokens": 183,
+  "seconds": 0.548,
+  "timestamp": "2026-12-27T15:13:57.398131Z"
+}

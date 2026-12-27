@@ -1,0 +1,13 @@
+{
+  "question": "What is the first author's surname on the original ALBERT paper?",
+  "doc": {
+    "name": "ALBERT",
+    "url": "https://arxiv.org/abs/1909.11942",
+    "text": "ALBERT. ALBERT: A Lite BERT for Self-supervised Learning of Language Representations First author: Zhenzhong Lan. First arXiv submission: 2019. 6 authors. Two techniques reduce the parameter count."
+  },
+  "answer": "Lan",
+  "raw": "{\n  \"answer\": \"Lan\"\n}",
+  "tokens": 234,
+  "seconds": 0.59,
+  "timestamp": "2026-12-27T15:14:04.398731Z"
+}

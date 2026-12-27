@@ -1,0 +1,9 @@
+{
+  "question": "What is the number of the local folder where I saved the original RAG paper?",
+  "doc": null,
+  "answer": "?",
+  "raw": "{\n  \"answer\": null\n}",
+  "tokens": 187,
+  "seconds": 0.527,
+  "timestamp": "2026-12-27T15:14:39.306409Z"
+}

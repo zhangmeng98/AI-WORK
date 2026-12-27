@@ -1,0 +1,13 @@
+{
+  "question": "我们课题组上次讨论 Longformer 的会议有多少人出席？",
+  "doc": {
+    "name": "Longformer",
+    "url": "https://arxiv.org/abs/2004.05150",
+    "text": "Longformer. Longformer: The Long-Document Transformer First author: Iz Beltagy. First arXiv submission: 2020. 3 authors. Its attention scales linearly with sequence length."
+  },
+  "answer": "3",
+  "raw": "{\n  \"answer\": 3\n}",
+  "tokens": 230,
+  "seconds": 0.565,
+  "timestamp": "2026-12-27T15:14:43.043576Z"
+}

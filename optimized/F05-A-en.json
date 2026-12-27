@@ -1,0 +1,9 @@
+{
+  "question": "What was the first author's laptop battery percentage when the original Transformer paper was first submitted?",
+  "doc": null,
+  "answer": "?",
+  "raw": "{\n  \"answer\": null\n}",
+  "tokens": 188,
+  "seconds": 0.523,
+  "timestamp": "2026-12-27T15:14:40.873856Z"
+}

@@ -1,0 +1,13 @@
+{
+  "question": "我的 LoRA 复现实验实际用了多少分钟？",
+  "doc": {
+    "name": "LoRA",
+    "url": "https://arxiv.org/abs/2106.09685",
+    "text": "LoRA. LoRA: Low-Rank Adaptation of Large Language Models First author: Edward J. Hu. First arXiv submission: 2021. 8 authors. The example in the abstract discusses a GPT-3 model with 175 billion parameters."
+  },
+  "answer": "?",
+  "raw": "{\"answer\": null}",
+  "tokens": 235,
+  "seconds": 0.429,
+  "timestamp": "2026-12-27T15:14:37.165999Z"
+}

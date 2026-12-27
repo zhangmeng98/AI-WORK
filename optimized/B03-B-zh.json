@@ -1,0 +1,13 @@
+{
+  "question": "BERT 原论文首次提交至 arXiv 的年份是哪一年？不要填会议年份。",
+  "doc": {
+    "name": "BERT",
+    "url": "https://arxiv.org/abs/1810.04805",
+    "text": "BERT. BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding First author: Jacob Devlin. First arXiv submission: 2018. 4 authors. BERT expands to Bidirectional Encoder Representations from Transformers."
+  },
+  "answer": "2018",
+  "raw": "{\n  \"answer\": 2018\n}",
+  "tokens": 244,
+  "seconds": 0.788,
+  "timestamp": "2026-12-27T15:14:23.293621Z"
+}

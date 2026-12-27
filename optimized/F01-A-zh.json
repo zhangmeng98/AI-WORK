@@ -1,0 +1,9 @@
+{
+  "question": "我第一次阅读 BERT 论文是哪一年？",
+  "doc": null,
+  "answer": "2018",
+  "raw": "{\n  \"answer\": 2018\n}",
+  "tokens": 184,
+  "seconds": 0.617,
+  "timestamp": "2026-12-27T15:14:31.800516Z"
+}

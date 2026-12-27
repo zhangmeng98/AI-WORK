@@ -1,0 +1,13 @@
+{
+  "question": "What is the first author's surname on the original RAG paper?",
+  "doc": {
+    "name": "RAG",
+    "url": "https://arxiv.org/abs/2005.11401",
+    "text": "RAG. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks First author: Patrick Lewis. First arXiv submission: 2020. 12 authors. The paper studies retrieval-augmented generation."
+  },
+  "answer": "Lewis",
+  "raw": "{\n  \"answer\": \"Lewis\"\n}",
+  "tokens": 229,
+  "seconds": 0.542,
+  "timestamp": "2026-12-27T15:13:55.241281Z"
+}

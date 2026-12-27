@@ -1,0 +1,9 @@
+{
+  "question": "首次提交 Transformer 原论文时，第一作者的电脑还剩百分之多少电量？",
+  "doc": null,
+  "answer": "?",
+  "raw": "{\n  \"answer\": null\n}",
+  "tokens": 191,
+  "seconds": 0.52,
+  "timestamp": "2026-12-27T15:14:40.351007Z"
+}

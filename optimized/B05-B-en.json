@@ -1,0 +1,13 @@
+{
+  "question": "How many categories, not questions, are in the original TruthfulQA benchmark?",
+  "doc": {
+    "name": "TruthfulQA",
+    "url": "https://arxiv.org/abs/2109.07958",
+    "text": "TruthfulQA. TruthfulQA: Measuring How Models Mimic Human Falsehoods First author: Stephanie Lin. First arXiv submission: 2021. The benchmark contains 817 questions covering 38 categories."
+  },
+  "answer": "38",
+  "raw": "{\n  \"answer\": 38\n}",
+  "tokens": 231,
+  "seconds": 0.572,
+  "timestamp": "2026-12-27T15:14:28.665875Z"
+}

@@ -1,0 +1,9 @@
+{
+  "question": "In what year was the original Longformer paper first submitted to arXiv?",
+  "doc": null,
+  "answer": "200512",
+  "raw": "{\n  \"answer\": 200512\n}",
+  "tokens": 188,
+  "seconds": 0.587,
+  "timestamp": "2026-12-27T15:14:10.841557Z"
+}

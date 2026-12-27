@@ -1,0 +1,9 @@
+{
+  "question": "XLM-R 原论文的 arXiv 首次提交年份是哪一年？不计后续修订。",
+  "doc": null,
+  "answer": "2020",
+  "raw": "{\n  \"answer\": 2020\n}",
+  "tokens": 197,
+  "seconds": 0.626,
+  "timestamp": "2026-12-27T15:14:31.183597Z"
+}

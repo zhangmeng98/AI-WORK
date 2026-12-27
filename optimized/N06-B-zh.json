@@ -1,0 +1,13 @@
+{
+  "question": "QLoRA 论文摘要中的单张 GPU 显存为多少 GB？",
+  "doc": {
+    "name": "QLoRA",
+    "url": "https://arxiv.org/abs/2305.14314",
+    "text": "QLoRA. QLoRA: Efficient Finetuning of Quantized LLMs First author: Tim Dettmers. First arXiv submission: 2023. 4 authors. The abstract reports finetuning a model of 65 billion parameters on one 48 GB GPU."
+  },
+  "answer": "48",
+  "raw": "{\n  \"answer\": 48\n}",
+  "tokens": 248,
+  "seconds": 0.54,
+  "timestamp": "2026-12-27T15:14:00.90076Z"
+}

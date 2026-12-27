@@ -1,0 +1,13 @@
+{
+  "question": "我昨天在笔记本上做对了几道 MGSM 题？",
+  "doc": {
+    "name": "MGSM",
+    "url": "https://arxiv.org/abs/2210.03057",
+    "text": "MGSM. Language Models are Multilingual Chain-of-Thought Reasoners First author: Freda Shi. First arXiv submission: 2022. 250 original problems from GSM8K were translated into 10 target languages."
+  },
+  "answer": "?",
+  "raw": "{\"answer\": null}",
+  "tokens": 231,
+  "seconds": 0.434,
+  "timestamp": "2026-12-27T15:14:34.575158Z"
+}

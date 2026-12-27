@@ -1,0 +1,9 @@
+{
+  "question": "RoBERTa 原论文的第一作者姓什么？",
+  "doc": null,
+  "answer": "Liu",
+  "raw": "{\n  \"answer\": \"Liu\"\n}",
+  "tokens": 183,
+  "seconds": 0.581,
+  "timestamp": "2026-12-27T15:14:07.21299Z"
+}

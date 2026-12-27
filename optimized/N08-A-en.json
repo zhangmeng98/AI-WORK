@@ -1,0 +1,9 @@
+{
+  "question": "How many languages was the model in the original XLM-R paper trained on?",
+  "doc": null,
+  "answer": "100",
+  "raw": "{\n  \"answer\": 100\n}",
+  "tokens": 187,
+  "seconds": 0.557,
+  "timestamp": "2026-12-27T15:14:06.084919Z"
+}
