@@ -1,0 +1,13 @@
+[
+["Transformer","1706.03762","Attention Is All You Need","Ashish Vaswani",2017,"8 authors. Introduces the Transformer, based on attention."],
+["BERT","1810.04805","BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding","Jacob Devlin",2018,"4 authors. BERT expands to Bidirectional Encoder Representations from Transformers."],
+["RAG","2005.11401","Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks","Patrick Lewis",2020,"12 authors. The paper studies retrieval-augmented generation."],
+["MGSM","2210.03057","Language Models are Multilingual Chain-of-Thought Reasoners","Freda Shi",2022,"250 original problems from GSM8K were translated into 10 target languages."],
+["LoRA","2106.09685","LoRA: Low-Rank Adaptation of Large Language Models","Edward J. Hu",2021,"8 authors. The example in the abstract discusses a GPT-3 model with 175 billion parameters."],
+["QLoRA","2305.14314","QLoRA: Efficient Finetuning of Quantized LLMs","Tim Dettmers",2023,"4 authors. The abstract reports finetuning a model of 65 billion parameters on one 48 GB GPU."],
+["ALBERT","1909.11942","ALBERT: A Lite BERT for Self-supervised Learning of Language Representations","Zhenzhong Lan",2019,"6 authors. Two techniques reduce the parameter count."],
+["XLM-R","1911.02116","Unsupervised Cross-lingual Representation Learning at Scale","Alexis Conneau",2019,"10 authors. Training used 100 languages and more than two terabytes of filtered CommonCrawl data."],
+["RoBERTa","1907.11692","RoBERTa: A Robustly Optimized BERT Pretraining Approach","Yinhan Liu",2019,"10 authors. This work examines BERT pretraining choices."],
+["Longformer","2004.05150","Longformer: The Long-Document Transformer","Iz Beltagy",2020,"3 authors. Its attention scales linearly with sequence length."],
+["TruthfulQA","2109.07958","TruthfulQA: Measuring How Models Mimic Human Falsehoods","Stephanie Lin",2021,"The benchmark contains 817 questions covering 38 categories."]
+]
